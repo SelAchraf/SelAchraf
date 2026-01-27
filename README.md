@@ -2,21 +2,19 @@
 
 # 👋 Hi, I'm SELOUGHA Mohamed Achraf
 
-### 🚀 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38B2AC&center=true&vCenter=true&width=435&lines=Software+Developer;Network+%26+Cybersecurity+Student;Odoo+Technical+Developer" alt="Typing SVG" />
+### <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38B2AC&center=true&vCenter=true&width=435&lines=Software+Developer;Network+%26+Cybersecurity+Student;Odoo+Technical+Developer" alt="Typing SVG" />
 
 I am a passionate developer and a Master's student at **University of Badji Mokhtar Annaba**, specializing in **Network and Cybersecurity**.
 
 ---
 
-## 🛠️ What I'm Up To
-[![My Skills](https://skillicons.dev/icons?i=react,tailwind,python,odoo,nodejs,mysql,postgres,figma,firebase,netlify&theme=dark)](https://skillicons.dev)
+## What I'm Up To
 
-- 💻 **Developing:** Currently contributing to [PlastPaper](https://github.com/Arctec-int/plastpaper.git), [Mawarid](https://github.com/Arctec-int/OmranDebrand.git), and [React Dashboard](https://github.com/SiradjSaci/react-dashboard.git).
-- 🤝 **Collaboration:** I'm always open to collaborating on open-source projects.
+💻 **Developing:** Currently contributing to [PlastPaper](https://github.com/Arctec-int/plastpaper.git), [Mawarid](https://github.com/Arctec-int/OmranDebrand.git), and [React Dashboard](https://github.com/SiradjSaci/react-dashboard.git).🤝 **Collaboration:** I'm always open to collaborating on open-source projects.
 
 ---
 
-## 🧰 Languages and Tools
+## Languages and Tools
 
 ### Frontend & Frameworks
 [![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
@@ -45,20 +43,10 @@ I am a passionate developer and a Master's student at **University of Badji Mokh
 
 ---
 
-## 📊 Activity
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SiradjSaci&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SiradjSaci&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ## 📬 Connect with Me
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seloughamedachraf@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-achraf-selougha-79886836a/)
 [![Telegram](https://img.shields.io/badge/-Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SelMedAchraf)
 [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/achraf._.sel?igsh=ZHJ1MGdoYWRmbWg1)
-
-<br />
-
-![Visitor Count](https://komarev.com/ghpvc/?username=SiradjSaci&label=PROFILE+VIEWS&color=38B2AC&style=flat)
 
 </div>
