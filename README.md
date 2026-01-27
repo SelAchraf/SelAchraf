@@ -1,13 +1,13 @@
 # 👋 Hi, I'm SELOUGHA Mohamed Achraf
 
-### 🚀 Software Developer | Cybersecurity Student
-I am a passionate developer and a Master's student at **University of Badji Mokhtar Annaba**, specializing in **Network and Cybersecurity**. I bridge the gap between building functional applications and ensuring they are secure and scalable.
+### 🚀 Software Developer | Network & Cybersecurity Student | Odoo Technical Developer
+I am a passionate developer and a Master's student at **University of Badji Mokhtar Annaba**, specializing in **Network and Cybersecurity**
 
 ---
 
 ## 🛠️ What I'm Up To
 - 💻 **Developing:** Currently contributing to [PlastPaper](https://github.com/Arctec-int/plastpaper.git), [Mawarid](https://github.com/Arctec-int/OmranDebrand.git), and [React Dashboard](https://github.com/SiradjSaci/react-dashboard.git).
-- 🤝 **Collaboration:** I'm always open to collaborating on open-source projects or interesting security research.
+- 🤝 **Collaboration:** I'm always open to collaborating on open-source projects.
 
 ---
 
