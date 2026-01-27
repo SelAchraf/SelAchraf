@@ -10,7 +10,15 @@ I am a passionate developer and a Master's student at **University of Badji Mokh
 
 ## What I'm Up To
 
-💻 **Developing:** Currently contributing to [PlastPaper](https://github.com/Arctec-int/plastpaper.git), [Mawarid](https://github.com/Arctec-int/OmranDebrand.git), and [React Dashboard](https://github.com/SiradjSaci/react-dashboard.git).🤝 **Collaboration:** I'm always open to collaborating on open-source projects.
+💻 **Developing**
+<br>
+[PlastPaper](https://github.com/Arctec-int/plastpaper.git) • [Mawarid](https://github.com/Arctec-int/OmranDebrand.git) • [React Dashboard](https://github.com/SiradjSaci/react-dashboard.git)
+
+<br>
+
+🤝 **Collaboration**
+<br>
+I'm always open to collaborating on open-source projects.
 
 ---
 
