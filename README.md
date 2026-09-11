@@ -2,9 +2,10 @@
 
 # 👋 Hi, I'm SELOUGHA Mohamed Achraf
 
-### <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38B2AC&center=true&vCenter=true&width=435&lines=Software+Developer;Network+%26+Cybersecurity+Student;Odoo+Technical+Developer" alt="Typing SVG" />
+### <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38B2AC&center=true&vCenter=true&width=450&lines=Software+Developer;Network+%26+Cybersecurity+Graduate;Odoo+Technical+Developer" alt="Typing SVG" />
 
-I am a passionate developer and a Master's student at **University of Badji Mokhtar Annaba**, specializing in **Network and Cybersecurity**.
+I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. 
+Currently, I am expanding my expertise by exploring new technologies and diving into **system design concepts**.
 
 ---
 
