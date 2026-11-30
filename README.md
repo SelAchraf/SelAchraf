@@ -19,8 +19,8 @@
   <a href="https://wa.me/213657351003"><img src="https://img.shields.io/badge/WhatsApp-%2B213_657_35_10_03-38B2AC?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 </p>
 
-I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. 
-Currently, I am expanding my expertise by exploring new technologies and diving into **system design concepts**.
+<img src="assets/about-dark.svg#gh-dark-mode-only" width="620" alt="Hey! I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. Currently, I am expanding my expertise by exploring new technologies and diving into system design, DevOps and cloud concepts." />
+<img src="assets/about-light.svg#gh-light-mode-only" width="620" alt="Hey! I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. Currently, I am expanding my expertise by exploring new technologies and diving into system design, DevOps and cloud concepts." />
 
 ---
 
