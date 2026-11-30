@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1F7A76,100:38B2AC&height=210&section=header&text=SELOUGHA%20Mohamed%20Achraf&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%E2%80%A2%20Network%20and%20Cybersecurity%20%E2%80%A2%20Odoo&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="SELOUGHA Mohamed Achraf" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38B2AC&center=true&vCenter=true&width=450&lines=Software+Developer;Network+and+Cybersecurity+Graduate;Odoo+Technical+Developer" alt="Typing SVG" />
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SelAchraf&label=Profile%20Views&color=38B2AC&style=for-the-badge&abbreviated=true" alt="Profile Views" />
   <img src="https://img.shields.io/github/stars/SelAchraf?label=Total%20Stars&color=38B2AC&style=for-the-badge" alt="Total Stars" />
