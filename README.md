@@ -27,30 +27,74 @@
 
 ## Languages and Tools
 
-### Frontend & Frameworks
-[![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=white)](https://reactjs.org/)
-[![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![OWL](https://img.shields.io/badge/-OWL-714B83?style=flat&logo=odoo&logoColor=white)](https://github.com/odoo/owl)
-[![XML](https://img.shields.io/badge/-XML-FFA500?style=flat&logo=xml&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/XML)
-[![Tabulator](https://img.shields.io/badge/-Tabulator-4CAF50?style=flat&logo=tablecheck&logoColor=white)](https://tabulator.info/)
+### Languages
 
-### Backend, ERP & Data
-[![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![NodeJS](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![ExpressJS](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)](https://expressjs.com/)
-[![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![Odoo](https://img.shields.io/badge/-Odoo-EE0022?style=flat&logo=odoo&logoColor=white)](https://www.odoo.com/)
-[![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)](https://numpy.org/)
+<p>
+  <img src="https://img.shields.io/badge/Python-21262D?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-21262D?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-21262D?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/SQL-21262D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzQ0NzlBMSI%2BPHBhdGggZD0iTTEyIDJDNyAyIDMgMy44IDMgNnYxMmMwIDIuMiA0IDQgOSA0czktMS44IDktNFY2YzAtMi4yLTQtNC05LTR6bTAgMmM0LjQgMCA3IDEuNCA3IDJzLTIuNiAyLTcgMi03LTEuNC03LTIgMi42LTIgNy0yek01IDkuMUM2LjcgOS43IDkuMiAxMCAxMiAxMHM1LjMtLjMgNy0uOVYxMmMwIC42LTIuNiAyLTcgMnMtNy0xLjQtNy0yVjkuMXptMCA2QzYuNyAxNS43IDkuMiAxNiAxMiAxNnM1LjMtLjMgNy0uOVYxOGMwIC42LTIuNiAyLTcgMnMtNy0xLjQtNy0ydi0yLjl6Ii8%2BPC9zdmc%2B" alt="SQL" />
+  <img src="https://img.shields.io/badge/XML-21262D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y3OTMxRSI%2BPHBhdGggZD0iTTguNiAxNi42IDQgMTJsNC42LTQuNkw3LjIgNiAxLjIgMTJsNiA2IDEuNC0xLjR6bTYuOCAwTDIwIDEybC00LjYtNC42TDE2LjggNmw2IDYtNiA2LTEuNC0xLjR6Ii8%2BPC9zdmc%2B" alt="XML" />
+</p>
 
-### Design & Cloud Services
-[![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white)](https://www.figma.com/)
-[![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)](https://firebase.google.com/)
-[![Sanity](https://img.shields.io/badge/-Sanity-F03E2F?style=flat&logo=sanity&logoColor=white)](https://www.sanity.io/)
-[![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://www.netlify.com/)
+### Frontend
+
+<p>
+  <img src="https://img.shields.io/badge/React-21262D?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-21262D?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-21262D?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-21262D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzY2MzM5OSI%2BPHBhdGggZD0iTTAgMHYyMC4xNkEzLjg0IDMuODQgMCAwIDAgMy44NCAyNGgxNi4zMkEzLjg0IDMuODQgMCAwIDAgMjQgMjAuMTZWMy44NEEzLjg0IDMuODQgMCAwIDAgMjAuMTYgMFptMTQuMjU2IDEzLjA4YzEuNTYgMCAyLjI4IDEuMDggMi4zMDQgMi42NGgtMS42MDhjLjAyNC0uMjg4LS4wNDgtLjYtLjE0NC0uODQtLjA5Ni0uMTkyLS4yODgtLjI2NC0uNTUyLS4yNjQtLjQ1NiAwLS42OTYuMjY0LS42OTYuODQtLjAyNC41NzYuMjg4Ljg4OC43NjggMS4wOC43Mi4yODggMS42MDguNzQ0IDEuOTIgMS4yOTZxLjQzMi42NDguNDMyIDEuNjU2YzAgMS42MDgtLjkxMiAyLjU5Mi0yLjQ5NiAyLjU5Mi0xLjY1NiAwLTIuNC0xLjAzMi0yLjQyNC0yLjY4OGgxLjY4YzAgLjc5Mi4yNjQgMS4xNzYuNzkyIDEuMTc2LjI2NCAwIC40NTYtLjA3Mi41NTItLjI0LjE5Mi0uMzEyLjI0LTEuMTc2LS4wNDgtMS41MTItLjMxMi0uNDA4LS45MTItLjYtMS4zMi0uODE2cS0uODI4LS4zOTYtMS4yMjQtLjkzNmMtLjI0LS4zNi0uMzYtLjg4OC0uMzYtMS41MzYgMC0xLjQ0LjkzNi0yLjQ3MiAyLjQyNC0yLjQ0OG01LjQgMGMxLjU4NCAwIDIuMzA0IDEuMDggMi4zMjggMi42NGgtMS42MDhjMC0uMjg4LS4wNDgtLjYtLjE2OC0uODQtLjA5Ni0uMTkyLS4yNjQtLjI2NC0uNTI4LS4yNjQtLjQ4IDAtLjcyLjI2NC0uNzIuODRzLjI4OC44ODguNzkyIDEuMDhjLjY5Ni4yODggMS42MDguNzQ0IDEuOTIgMS4yOTYuMjY0LjQzMi40MDguOTg0LjQwOCAxLjY1Ni4wMjQgMS42MDgtLjg4OCAyLjU5Mi0yLjQ3MiAyLjU5Mi0xLjY4IDAtMi40MjQtMS4wNTYtMi40NDgtMi42ODhoMS42OGMwIC43NDQuMjY0IDEuMTc2Ljc5MiAxLjE3Ni4yNjQgMCAuNDU2LS4wNzIuNTUyLS4yNC4yMTYtLjMxMi4yNjQtMS4xNzYtLjA0OC0xLjUxMi0uMjg4LS40MDgtLjg4OC0uNi0xLjMyLS44MTYtLjU1Mi0uMjY0LS45Ni0uNTc2LTEuMi0uOTM2cy0uMzYtLjg4OC0uMzYtMS41MzZjLS4wMjQtMS40NC45MTItMi40NzIgMi40LTIuNDQ4bS0xMS4wMzEuMDE4Yy43MTEtLjAwNiAxLjQxOS4xOTggMS44MzkuNjMuNDMyLjQzMi42NzIgMS4xMjguNjQ4IDEuOTkySDkuMzM2Yy4wMjQtLjQ1Ni0uMDk2LS43OTItLjQzMi0uOTYtLjMxMi0uMTQ0LS43NjgtLjA0OC0uODg4LjI0LS4xMi4yNjQtLjE5Mi41NzYtLjE2OC44NjR2My41MDRjMCAuNzQ0LjI2NCAxLjEyOC43NjggMS4xMjhhLjY1LjY1IDAgMCAwIC41NTItLjI2NGMuMTY4LS4yNC4xOTItLjU1Mi4xNjgtLjg0aDEuNzc2Yy4wOTYgMS42MzItLjk4NCAyLjcxMi0yLjU2OCAyLjY4OC0xLjUzNiAwLTIuNDk2LS44NjQtMi40NzItMi40NzJ2LTQuMDMyYzAtLjgxNi4yNC0xLjQ0LjY5Ni0xLjg0OC40MzItLjQwOCAxLjE0Ni0uNjI0IDEuODU3LS42MyIvPjwvc3ZnPg%3D%3D" alt="CSS" />
+  <img src="https://img.shields.io/badge/OWL-21262D?style=for-the-badge&logo=odoo&logoColor=A24689" alt="OWL" />
+  <img src="https://img.shields.io/badge/QWeb-21262D?style=for-the-badge&logo=odoo&logoColor=A24689" alt="QWeb" />
+  <img src="https://img.shields.io/badge/Tabulator-21262D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNGQjQ0OSI%2BPHBhdGggZD0iTTMgM2gxOHYxOEgzVjN6bTIgMnY0aDZWNUg1em04IDB2NGg2VjVoLTZ6bS04IDZ2NGg2di00SDV6bTggMHY0aDZ2LTRoLTZ6bS04IDZ2Mmg2di0ySDV6bTggMHYyaDZ2LTJoLTZ6Ii8%2BPC9zdmc%2B" alt="Tabulator" />
+</p>
+
+### Backend & ERP
+
+<p>
+  <img src="https://img.shields.io/badge/Odoo-21262D?style=for-the-badge&logo=odoo&logoColor=A24689" alt="Odoo" />
+  <img src="https://img.shields.io/badge/Node.js-21262D?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-21262D?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express" />
+  <img src="https://img.shields.io/badge/REST_APIs-21262D?style=for-the-badge&logo=openapiinitiative&logoColor=6BA539" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/NumPy-21262D?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy" />
+</p>
+
+### Databases & CMS
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-21262D?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-21262D?style=for-the-badge&logo=redis&logoColor=FF4438" alt="Redis" />
+  <img src="https://img.shields.io/badge/Supabase-21262D?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Sanity-21262D?style=for-the-badge&logo=sanity&logoColor=0D0E12" alt="Sanity" />
+</p>
+
+### Cloud & DevOps
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-21262D?style=for-the-badge&logo=docker&logoColor=6172FF" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-21262D?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Nginx-21262D?style=for-the-badge&logo=nginx&logoColor=009639" alt="Nginx" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-21262D?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Vercel-21262D?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Netlify-21262D?style=for-the-badge&logo=netlify&logoColor=000000" alt="Netlify" />
+  <img src="https://img.shields.io/badge/Render-21262D?style=for-the-badge&logo=render&logoColor=FFFFFF" alt="Render" />
+  <img src="https://img.shields.io/badge/Cloudinary-21262D?style=for-the-badge&logo=cloudinary&logoColor=3448C5" alt="Cloudinary" />
+  <img src="https://img.shields.io/badge/Hostinger-21262D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzhDN0NGRiI%2BPHBhdGggZD0iTTE2LjQxNSAwdjcuMTZsNS43ODUgMy4zODRWMi45NDlMMTYuNDE1IDBaTTEuOCAwdjExLjIzN2gxOC44MTVMMTQuODkgOC4wOWwtNy40NTctLjAwM1YzLjAyNEwxLjggMFptMTQuNjE1IDIwLjg5NHYtNS4wMTlsLTcuNTE0LS4wMDVjLjAwNy4wMzMtNS44Mi0zLjE5Ny01LjgyLTMuMTk3bDE5LjExOS4wOTFWMjRsLTUuNzg1LTMuMTA2Wk0xLjggMTMuNTUxdjcuMzQzbDUuNjMzIDIuOTQ5di02Ljk4OEwxLjggMTMuNTUxWiIvPjwvc3ZnPg%3D%3D" alt="Hostinger" />
+</p>
+
+### Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Git-21262D?style=for-the-badge&logo=git&logoColor=F03C2E" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Linux-21262D?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/VS_Code-21262D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzIyQTdGMiI%2BPHBhdGggZD0iTTguNiAxNi42IDQgMTJsNC42LTQuNkw3LjIgNiAxLjIgMTJsNiA2IDEuNC0xLjR6bTYuOCAwTDIwIDEybC00LjYtNC42TDE2LjggNmw2IDYtNiA2LTEuNC0xLjR6Ii8%2BPC9zdmc%2B" alt="VS Code" />
+  <img src="https://img.shields.io/badge/PyCharm-21262D?style=for-the-badge&logo=pycharm&logoColor=21D789" alt="PyCharm" />
+  <img src="https://img.shields.io/badge/Postman-21262D?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman" />
+  <img src="https://img.shields.io/badge/Figma-21262D?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" />
+</p>
+
+---
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=SelAchraf&hide_border=true&ring=38B2AC&fire=38B2AC&currStreakLabel=38B2AC&sideNums=38B2AC&background=0D1117&currStreakNum=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" />
