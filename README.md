@@ -25,8 +25,6 @@
 
 ---
 
-## Languages and Tools
-
 ### Languages
 
 <p>
