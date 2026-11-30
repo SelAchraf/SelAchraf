@@ -52,6 +52,9 @@
 [![Sanity](https://img.shields.io/badge/-Sanity-F03E2F?style=flat&logo=sanity&logoColor=white)](https://www.sanity.io/)
 [![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://www.netlify.com/)
 
+<img src="https://streak-stats.demolab.com/?user=SelAchraf&hide_border=true&ring=38B2AC&fire=38B2AC&currStreakLabel=38B2AC&sideNums=38B2AC&background=0D1117&currStreakNum=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D#gh-dark-mode-only" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=SelAchraf&hide_border=true&ring=38B2AC&fire=38B2AC&currStreakLabel=38B2AC&sideNums=38B2AC&background=FFFFFF&currStreakNum=24292F&sideLabels=24292F&dates=57606A&stroke=D0D7DE#gh-light-mode-only" alt="GitHub Streak" />
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1F7A76,100:38B2AC&height=120&section=footer" width="100%" alt="Footer" />
 
 </div>
