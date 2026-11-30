@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1F7A76,100:38B2AC&height=210&section=header&text=SELOUGHA%20Mohamed%20Achraf&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%E2%80%A2%20Network%20and%20Cybersecurity%20%E2%80%A2%20Odoo&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="SELOUGHA Mohamed Achraf" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1F7A76,100:38B2AC&height=210&section=header&text=SELOUGHA%20Mohamed%20Achraf&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Software%20and%20Cloud%20Engineer%20%E2%80%A2%20Odoo%20Technical%20Developer&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="SELOUGHA Mohamed Achraf" />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SelAchraf&label=Profile%20Views&color=38B2AC&style=for-the-badge&abbreviated=true" alt="Profile Views" />
