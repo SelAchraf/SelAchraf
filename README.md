@@ -18,8 +18,8 @@
 </p>
 
 <img src="assets/avatar.png" width="210" align="left" alt="Avatar" />
-<img src="assets/about-dark.svg#gh-dark-mode-only" width="520" alt="Hey! I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. Currently, I am expanding my expertise by exploring new technologies and diving into system design, DevOps and cloud concepts." />
-<img src="assets/about-light.svg#gh-light-mode-only" width="520" alt="Hey! I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. Currently, I am expanding my expertise by exploring new technologies and diving into system design, DevOps and cloud concepts." />
+<img src="assets/hey-dark.svg#gh-dark-mode-only" width="520" alt="Hey! I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. Currently, I am expanding my expertise by exploring new technologies and diving into system design, DevOps and cloud concepts." />
+<img src="assets/hey-light.svg#gh-light-mode-only" width="520" alt="Hey! I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. Currently, I am expanding my expertise by exploring new technologies and diving into system design, DevOps and cloud concepts." />
 
 <br clear="all" />
 
