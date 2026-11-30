@@ -52,4 +52,6 @@
 [![Sanity](https://img.shields.io/badge/-Sanity-F03E2F?style=flat&logo=sanity&logoColor=white)](https://www.sanity.io/)
 [![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://www.netlify.com/)
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1F7A76,100:38B2AC&height=120&section=footer" width="100%" alt="Footer" />
+
 </div>
