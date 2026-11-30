@@ -4,6 +4,20 @@
 
 ### <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38B2AC&center=true&vCenter=true&width=450&lines=Software+Developer;Network+%26+Cybersecurity+Graduate;Odoo+Technical+Developer" alt="Typing SVG" />
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SelAchraf&label=Profile%20Views&color=38B2AC&style=for-the-badge&abbreviated=true" alt="Profile Views" />
+  <img src="https://img.shields.io/github/stars/SelAchraf?label=Total%20Stars&color=38B2AC&style=for-the-badge" alt="Total Stars" />
+  <img src="https://img.shields.io/github/followers/SelAchraf?label=Followers&color=38B2AC&style=for-the-badge" alt="Followers" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSelAchraf&query=%24.public_repos&label=Repositories&color=38B2AC&style=for-the-badge" alt="Repositories" />
+</p>
+
+<p align="center">
+  <a href="mailto:seloughamedachraf@gmail.com"><img src="https://img.shields.io/badge/Email-seloughamedachraf@gmail.com-38B2AC?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mohamed-achraf-selougha-79886836a/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed_Achraf-38B2AC?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/SelMedAchraf"><img src="https://img.shields.io/badge/Telegram-@SelMedAchraf-38B2AC?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://www.instagram.com/achraf._.sel"><img src="https://img.shields.io/badge/Instagram-@achraf.__.sel-38B2AC?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+
 I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. 
 Currently, I am expanding my expertise by exploring new technologies and diving into **system design concepts**.
 
@@ -35,13 +49,5 @@ Currently, I am expanding my expertise by exploring new technologies and diving 
 [![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)](https://firebase.google.com/)
 [![Sanity](https://img.shields.io/badge/-Sanity-F03E2F?style=flat&logo=sanity&logoColor=white)](https://www.sanity.io/)
 [![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)](https://www.netlify.com/)
-
----
-
-## 📬 Connect with Me
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seloughamedachraf@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-achraf-selougha-79886836a/)
-[![Telegram](https://img.shields.io/badge/-Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SelMedAchraf)
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/achraf._.sel?igsh=ZHJ1MGdoYWRmbWg1)
 
 </div>
