@@ -17,9 +17,10 @@
   <a href="https://wa.me/213657351003"><img src="https://img.shields.io/badge/WhatsApp-%2B213_657_35_10_03-38B2AC?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 </p>
 
-<img src="assets/avatar.png" width="210" align="left" alt="Avatar" />
-<img src="assets/hey-dark.svg#gh-dark-mode-only" width="520" alt="Hey! I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. Currently, I am expanding my expertise by exploring new technologies and diving into system design, DevOps and cloud concepts." />
-<img src="assets/hey-light.svg#gh-light-mode-only" width="520" alt="Hey! I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. Currently, I am expanding my expertise by exploring new technologies and diving into system design, DevOps and cloud concepts." />
+<img src="assets/ascii-dark.svg#gh-dark-mode-only" width="250" align="left" alt="ASCII portrait" />
+<img src="assets/ascii-light.svg#gh-light-mode-only" width="250" align="left" alt="ASCII portrait" />
+<img src="assets/hey-dark.svg#gh-dark-mode-only" width="500" alt="Hey! I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. Currently, I am expanding my expertise by exploring new technologies and diving into system design, DevOps and cloud concepts." />
+<img src="assets/hey-light.svg#gh-light-mode-only" width="500" alt="Hey! I am a passionate developer dedicated to building scalable web applications and crafting efficient software solutions. Currently, I am expanding my expertise by exploring new technologies and diving into system design, DevOps and cloud concepts." />
 
 <br clear="all" />
 
