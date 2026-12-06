@@ -1,0 +1,47 @@
+name: Update streak stats
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # Every day at 00:17 UTC
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/streak-stats.yml"
+  workflow_dispatch: # Run manually from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: streak-stats
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate dark streak card
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&disable_animations=true&hide_border=true&ring=38B2AC&fire=38B2AC&currStreakLabel=38B2AC&sideNums=38B2AC&background=0D1117&currStreakNum=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D
+          path: assets/streak-dark.svg
+          # Optional: add a STREAK_STATS_TOKEN secret (PAT) to include private contributions
+          token: ${{ secrets.STREAK_STATS_TOKEN || github.token }}
+
+      - name: Generate light streak card
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&disable_animations=true&hide_border=true&ring=38B2AC&fire=38B2AC&currStreakLabel=38B2AC&sideNums=38B2AC&background=FFFFFF&currStreakNum=24292F&sideLabels=24292F&dates=57606A&stroke=D0D7DE
+          path: assets/streak-light.svg
+          token: ${{ secrets.STREAK_STATS_TOKEN || github.token }}
+
+      - name: Commit updated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/streak-dark.svg assets/streak-light.svg
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          git commit -m "Update streak stats"
+          git push
