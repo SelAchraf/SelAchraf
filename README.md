@@ -95,10 +95,8 @@
 
 ---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg" />
-  <img src="assets/streak-light.svg" alt="GitHub Streak" />
-</picture>
+<img src="assets/streak-dark.svg#gh-dark-mode-only" alt="GitHub Streak" />
+<img src="assets/streak-light.svg#gh-light-mode-only" alt="GitHub Streak" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1F7A76,100:38B2AC&height=120&section=footer" width="100%" alt="Footer" />
 
